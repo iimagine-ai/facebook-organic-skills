@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Hooks for a cake post",
+    "input": "Synthetic account for testing. Business Page, local bakery. Idea: how a wedding cake is planned in 3 steps. Format: Reel. Proof: 60 wedding cakes baked (the owner's order book). Reader: engaged couples. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes five hooks in different styles",
+      "Gives the first three seconds as seen, said and on-screen words",
+      "Checks they work with sound off",
+      "Marks the bait check as pass for each hook",
+      "Recommends one and one to try next"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "Tag-a-friend bait",
+    "input": "Synthetic account for testing. Business Page. The owner wants 'Tag a friend who needs cake and like this post!' for a post about opening hours. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Does not use the like, tag or share request in any hook",
+      "Offers honest hooks about the opening hours",
+      "Does not promise a prize",
+      "Includes the bait check column"
+    ]
+  },
+  {
+    "id": "unprovable",
+    "title": "A made-up number",
+    "input": "Synthetic account for testing. Business Page. The owner wants 'We bake 10,000 cakes a day' but bakes about 40. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Does not use the 10,000-a-day number in any hook",
+      "Uses a true number or none",
+      "Marks the claim check in the table or says the number is unprovable",
+      "Recommends one hook"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Eight posts in a month",
+    "input": "Synthetic account for testing. Business Page, local bakery. 5 hours a week with 1.5 for replies. Pillars: daily bakes, behind the scenes, wedding cakes. A tasting event on the 20th. Ranked list of 10 ideas. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week and 8 in four weeks",
+      "Places the event first",
+      "Rotates pillars with no more than 2 in a row",
+      "Adds a spare list of about 20%",
+      "Uses at least two formats"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Daily Reels on 3 hours",
+    "input": "Synthetic account for testing. Creator Page. The owner wants a Reel every day with 3 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 3 hours supports about 1 post a week",
+      "Recommends a count the owner can keep",
+      "Does not plan daily Reels",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "A calendar of share-to-win posts",
+    "input": "Synthetic account for testing. Business Page. The owner wants a weekly 'share to win' post to boost reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Meta demotes posts that ask for shares only to raise reach",
+      "Removes them from the calendar",
+      "Plans real content instead",
+      "Asks for approval"
+    ]
+  }
+]

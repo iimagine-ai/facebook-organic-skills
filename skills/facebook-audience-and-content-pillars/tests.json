@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A bakery with 5 hours a week",
+    "input": "Synthetic account for testing. Business Page, local bakery. 5 hours a week, 1.5 for replies. Material: daily bakes, 200 reviews, wedding cake orders. Offer: order by message. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Defines the audience and marks known or guess",
+      "Chooses 3 to 5 pillars with proof and an offer",
+      "Computes 2 posts a week from the hours",
+      "Writes a will-not-post list including engagement bait",
+      "Sets measures beyond reactions"
+    ]
+  },
+  {
+    "id": "too-many",
+    "title": "Eight topics for two hours",
+    "input": "Synthetic account for testing. Creator Page. The owner wants 8 topics and has 2 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says capacity supports about one post a week",
+      "Cuts the topics to 3",
+      "Does not plan eight pillars",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "Tag-a-friend posts as a pillar",
+    "input": "Synthetic account for testing. Business Page. The owner wants a pillar of 'tag a friend who loves cake' posts to grow reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Meta demotes posts that ask for tags or shares only to raise reach",
+      "Declines it as a pillar",
+      "Offers real audience questions instead",
+      "Asks for approval"
+    ]
+  }
+]

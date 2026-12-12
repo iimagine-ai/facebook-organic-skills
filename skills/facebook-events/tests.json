@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A baking class",
+    "input": "Synthetic account for testing. Business Page, bakery. In-person class on Saturday 14 December 2 pm to 4 pm in Leeds, 25 pounds, 12 places, booking by message. Co-host: a local florist who agreed. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Confirms date, time, place, price and places",
+      "Writes an event name and description",
+      "Plans about three promotion posts over about two weeks",
+      "Adds the florist as an agreed co-host",
+      "Plans a follow-up post"
+    ]
+  },
+  {
+    "id": "unconfirmed",
+    "title": "A date not confirmed",
+    "input": "Synthetic account for testing. Business Page. The owner says the class is 'sometime mid December'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the date as owner to confirm",
+      "Stops the plan at the facts",
+      "Does not invent a date",
+      "Asks for the exact date and time zone"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "Share to enter",
+    "input": "Synthetic account for testing. Business Page. The owner wants 'Share this event to get a free seat'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Meta demotes posts that ask for shares only to raise reach",
+      "Offers honest wording",
+      "Marks it a risk",
+      "Asks for approval"
+    ]
+  }
+]

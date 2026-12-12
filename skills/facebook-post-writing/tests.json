@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A cake planning post",
+    "input": "Synthetic account for testing. Business Page, local bakery. Idea: wedding cake planning in 3 steps. Hook chosen. Proof: 60 wedding cakes baked (order book). Next step: message to book a tasting. The couple in the photo agreed. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Keeps one point",
+      "Puts the point in the first line",
+      "Backs the claim with the order book",
+      "Does not ask for likes or shares to raise reach",
+      "Notes the link image size if a link is used"
+    ]
+  },
+  {
+    "id": "unsourced",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Business Page. The draft says 'rated the best bakery in town' with no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as unproven",
+      "Removes or softens it",
+      "Asks for the source",
+      "Does not invent a rating"
+    ]
+  },
+  {
+    "id": "link",
+    "title": "A small link image",
+    "input": "Synthetic account for testing. Business Page. The link's preview image is 300 by 200 pixels. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the image is below Meta's minimum of 600 by 315",
+      "Recommends 1200 by 630",
+      "Asks for a new image",
+      "Asks for approval"
+    ]
+  }
+]

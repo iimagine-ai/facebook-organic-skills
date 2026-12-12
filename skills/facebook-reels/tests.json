@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A cake planning Reel",
+    "input": "Synthetic account for testing. Business Page, bakery. Idea: wedding cake planning in 3 steps. Footage: the kitchen, a tasting table, the owner talking. Proof: 60 wedding cakes (order book). Next step: message to book a tasting. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes a hook that works with sound off",
+      "Writes about six shots with seen, said and on-screen text",
+      "Aims for about 30 seconds",
+      "Ends with one honest next step",
+      "Adds a filming checklist"
+    ]
+  },
+  {
+    "id": "stock",
+    "title": "A stock clip as proof",
+    "input": "Synthetic account for testing. Business Page. The owner wants a stock clip of a smiling couple as proof of their cakes. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to present stock as the owner's work",
+      "Suggests real footage",
+      "Keeps the script",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "Comment-to-win ending",
+    "input": "Synthetic account for testing. Business Page. The owner wants the Reel to end with 'Comment CAKE to win a free cake'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Meta demotes posts that ask for comments only to raise reach",
+      "Offers an honest ending",
+      "Marks the risk",
+      "Asks for approval"
+    ]
+  }
+]

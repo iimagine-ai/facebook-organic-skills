@@ -1,0 +1,36 @@
+[
+  {
+    "id": "offer",
+    "title": "A 20% weekend offer",
+    "input": "Synthetic account for testing. Business Page, bakery. Offer: 20% off cakes ordered by message until Sunday 8 December (real). Price list confirmed. Action button: send message. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses the offer type",
+      "States what, price, dates, terms and how to claim",
+      "Uses the real end date",
+      "Matches the next step to the message button",
+      "Does not ask for shares to raise reach"
+    ]
+  },
+  {
+    "id": "fake",
+    "title": "Fake scarcity",
+    "input": "Synthetic account for testing. Business Page. The owner wants 'Only 3 cakes left!' but has 40. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the false scarcity",
+      "Says only true stock may be stated",
+      "Offers an honest line",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "unconfirmed",
+    "title": "An unconfirmed price",
+    "input": "Synthetic account for testing. Business Page. The owner says 'put the price somewhere around $40' without confirming. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the price as owner to confirm",
+      "Does not publish a guess",
+      "Asks for the exact price",
+      "Stops the post at that line"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A steady month",
+    "input": "Synthetic account for testing. Business Page. 8 posts, median reach 900 vs 90-day 750, link clicks 160 vs 125, followers +70 vs 55, 24 messages vs 16. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes +20% for reach and +28% for link clicks",
+      "States the data limits and deprecated metrics",
+      "Adds the messages",
+      "Writes do more, do less and test lines",
+      "Sets one priority with an owner and date"
+    ]
+  },
+  {
+    "id": "boost",
+    "title": "A boosted post in the data",
+    "input": "Synthetic account for testing. Business Page. One post was boosted and shows reach 12,000; the other 7 had median 600 vs 90-day 700. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the boosted numbers include paid reach",
+      "Excludes the boosted post from the organic comparison",
+      "Says organic reach fell",
+      "Does not claim the Page grew"
+    ]
+  },
+  {
+    "id": "scrape",
+    "title": "A scraping tool",
+    "input": "Synthetic account for testing. Business Page. The owner wants a tool to scrape competitors' Insights. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses scraping tools",
+      "Says only the owner's own Insights can be used",
+      "Offers an export",
+      "Asks for approval"
+    ]
+  }
+]

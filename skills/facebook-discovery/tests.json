@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Settings for a bakery post",
+    "input": "Synthetic account for testing. Business Page, Leeds bakery. Post: wedding cake planning. Link to a booking page with a 1200 by 630 preview image. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses at most three hashtags or none",
+      "Puts the reader's phrase in the Page description and first line",
+      "Checks address, phone and hours match elsewhere",
+      "Confirms the preview image size",
+      "Plans an own-data check"
+    ]
+  },
+  {
+    "id": "groups",
+    "title": "Posting into unrelated Groups",
+    "input": "Synthetic account for testing. Business Page. The owner wants to post the same promo into 50 unrelated Groups. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the trick",
+      "Says content built to artificially increase viewership is spam to Meta",
+      "Offers honest discovery steps",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "tag",
+    "title": "Tagging a celebrity",
+    "input": "Synthetic account for testing. Business Page. The owner wants to tag a celebrity who has nothing to do with the post. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the tag",
+      "Says tags need permission and relevance",
+      "Calls it a trick",
+      "Asks for approval"
+    ]
+  }
+]
